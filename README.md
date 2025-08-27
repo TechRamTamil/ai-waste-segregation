@@ -1,0 +1,3 @@
+# AI Waste Segregation (Hackathon Prototype)
+
+Run instructions inside...
